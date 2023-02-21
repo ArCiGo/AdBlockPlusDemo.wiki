@@ -17,7 +17,14 @@ A short test plan for **Adblock Plus** extension, as part of the technical asses
 ## Test Scenarios 💻
 
 ```gherkin
-Feature: 
+Feature: As a user, I should be able to perform any config in the extension
+
+# "ID" and "Timestamp" are calculated when the request is sent
+Scenario: Add a custom filter list
+    Given the following body request value "ID", "CustomFilterName", "Timestamp"
+    When I send it
+    Then I should get a successful body response
+    And the status code should be 200
 ```
 
 ## Risks ☠️
