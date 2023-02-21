@@ -7,12 +7,18 @@ A short test plan for **Adblock Plus** extension, as part of the technical asses
 ## Assumptions 🤔
 
 * Extension is ready and deployed in demo environment.
-* Unit tests were made by the Development team, and have passed in the development environment.
+* Prior review with the Development team, the unit tests were made according to the AC, having other unit tests that covered edge cases.
+* Unit tests have passed in the development environment.
+* The **Development** team and the **PO** gave a brief walkthrough to the Testing team through the app to check what was made and if the features met the requirements.
 
 ## Useful questions to ask before the testing process ?
 
-* What do the JSON requests trace? How are they formed? Where does the data come?
-* Could you provide more information about the requests and responses sent?
+* What do the JSON requests trace? How are they formed? Where does the data come from?
+* Are there validations for the properties sent to the server?
+* What are the server responses? How are they formed?
+* Why if the server returns a 4xx status code, the ID and timestamp are deleted?
+* Are the data stored in a DB?
+* Are there observability tools available for development/testing, like Splunk?
 
 ## Test Scenarios 💻
 
@@ -35,6 +41,7 @@ Scenario: Attempt to get a custom filter that does not exist
 
 ## Risks ☠️
 
+* Development team and PO may not be available to answer all the questions about the product under test.
 * Lack of clarity in the requirements about the product under test.
 * Extraordinary events, such as vacations, illnesses, pandemics, deaths, PTOs, holidays, etcetera.
 * Deadline.
