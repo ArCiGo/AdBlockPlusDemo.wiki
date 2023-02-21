@@ -25,6 +25,12 @@ Scenario: Add a custom filter list
     When I send it
     Then I should get a successful body response
     And the status code should be 200
+
+Scenario: Attempt to get a custom filter that does not exist
+   Given the following {{url}}/customfilters/{{id}} GET endpoint with a non-existing ID
+   When I send it
+   Then I should see an error message
+   And the status code should be 404
 ```
 
 ## Risks ☠️
