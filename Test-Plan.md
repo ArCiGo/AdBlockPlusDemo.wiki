@@ -2,11 +2,17 @@ A short test plan for **Adblock Plus** extension, as part of the technical asses
 
 ## Objectives 🎯
 
-* Functional testing of the API, at user level.
+Validate the JSON format and frequency.
+
+* **Coverage:** Data Integration testing.
+* **Non Coverage:** Unit Testing, System Testing, Performance Testing.
+
+**Environment:** Demo.
 
 ## Assumptions 🤔
 
 * Extension is ready and deployed in demo environment.
+* Demo environment is available and ready to use.
 * Prior review with the Development team, the unit tests were made according to the AC, having other unit tests that covered edge cases.
 * Unit tests have passed in the development environment.
 * The **Development** team and the **PO** gave a brief walkthrough to the Testing team through the app to check what was made and if the features met the requirements.
