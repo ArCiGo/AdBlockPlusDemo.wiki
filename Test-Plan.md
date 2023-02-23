@@ -8,6 +8,7 @@ Validate the JSON format and frequency.
 * **Non Coverage:** Unit Testing, System Testing, Performance Testing.
 
 **Environment:** Demo.
+**Test Strategy:** Methodical, to validate the different code responses (happy path and non-happy path).
 
 ## Assumptions 🤔
 
@@ -23,7 +24,7 @@ Validate the JSON format and frequency.
 * Are there validations for the properties sent to the server?
 * What are the server responses? How are they formed?
 * Why if the server returns a 4xx status code, the ID and timestamp are deleted?
-* Are the data stored in a DB?
+* Are the data stored in a DB? Do we have access to it?
 * Are there observability tools available for development/testing, like Splunk?
 
 ## Test Scenarios 💻
